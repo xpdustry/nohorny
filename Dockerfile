@@ -29,40 +29,24 @@ COPY nohorny-common/build.gradle.kts nohorny-common/
 COPY nohorny-plugin/build.gradle.kts nohorny-plugin/
 COPY nohorny-frontend/build.gradle.kts nohorny-frontend/
 COPY nohorny-server/build.gradle.kts nohorny-server/
-
-
-FROM ghcr.io/pnpm/pnpm:12.16.1@sha256:33081d3d2c96ba582d316cfd630f0f43961d9c60ff919b50edd1835a1462976b AS frontend
-
-RUN pnpm runtime set node 24 -g
-
-WORKDIR /app
-
-COPY nohorny-frontend/package.json nohorny-frontend/pnpm-lock.yaml nohorny-frontend/pnpm-workspace.yaml ./
-
-# The store cache lives outside /pnpm. A mount over /pnpm/store would hide the Node.js that pnpm installed
-RUN --mount=type=cache,id=pnpm,target=/var/cache/pnpm \
-    pnpm install --store-dir /var/cache/pnpm --frozen-lockfile
-
-COPY nohorny-frontend/ ./
-
-RUN pnpm run build
+COPY nohorny-server-standalone/build.gradle.kts nohorny-server-standalone/
 
 
 FROM gradle AS build
 
 ARG IS_RELEASE=false
 
-ENV GRADLE_ARGS="-Pis_release=${IS_RELEASE} -Pprebuilt_frontend=prebuilt-frontend"
+ENV GRADLE_ARGS="-Pis_release=${IS_RELEASE}"
 
 RUN --mount=type=cache,target=/cache/.gradle \
     gradle dependencies --no-daemon --stacktrace ${GRADLE_ARGS}
 
 COPY nohorny-common/src/ nohorny-common/src/
 COPY nohorny-server/src/ nohorny-server/src/
-COPY --from=frontend /app/dist/client prebuilt-frontend/
+COPY nohorny-server-standalone/src/ nohorny-server-standalone/src/
 
 RUN --mount=type=cache,target=/cache/.gradle \
-    gradle :nohorny-server:build -x test --no-daemon --stacktrace --build-cache ${GRADLE_ARGS}
+    gradle :nohorny-server-standalone:shadowJar --no-daemon --stacktrace --build-cache ${GRADLE_ARGS}
 
 
 FROM docker.io/eclipse-temurin:26-jre@sha256:0dbf52b3861a84e2a19c503245504e5a71a5f071ccb9c48997efd4a3454a52b7 AS runtime
@@ -73,7 +57,7 @@ RUN groupadd -g 1001 appgroup && \
 
 WORKDIR /app
 
-COPY --from=build --chown=appuser:appgroup /app/nohorny-server/build/libs/nohorny-server.jar nohorny-server.jar
+COPY --from=build --chown=appuser:appgroup /app/nohorny-server-standalone/build/libs/nohorny-server-standalone.jar nohorny-server.jar
 
 ENV JAVA_OPTS="-server \
     -XX:+UseContainerSupport \
@@ -81,8 +65,9 @@ ENV JAVA_OPTS="-server \
     -XX:+UseG1GC \
     -Djava.security.egd=file:/dev/./urandom"
 
-ENV NOHORNY_STORAGE_DATABASE=/data/database.sqlite \
-    NOHORNY_STORAGE_IMAGES=/data/images
+# The container has its own network, the published port decides what the host exposes
+ENV NOHORNY_HTTP_HOST=0.0.0.0 \
+    NOHORNY_DATA_DIRECTORY=/data
 
 VOLUME ["/data"]
 
@@ -90,4 +75,5 @@ USER appuser
 
 EXPOSE 8080
 
-ENTRYPOINT ["sh", "-c", "java $JAVA_OPTS -jar nohorny-server.jar"]
+# exec makes Java the PID 1, otherwise the shell gets the SIGTERM of docker stop and never forwards it
+ENTRYPOINT ["sh", "-c", "exec java $JAVA_OPTS -jar nohorny-server.jar"]

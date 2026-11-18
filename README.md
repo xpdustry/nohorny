@@ -146,187 +146,77 @@ The code is split into these modules:
 | --- | --- |
 | [`nohorny-plugin`](nohorny-plugin) | Track buildings, render art, call the API, and moderate the game. |
 | [`nohorny-common`](nohorny-common) | Shared image types, geometry, and API response types. |
-| [`nohorny-server`](nohorny-server) | Classification API, accounts, rate limits, storage, and request history. |
+| [`nohorny-server`](nohorny-server) | The classification server as a library, started through the lifecycle API of `nohorny-common`. |
+| [`nohorny-server-standalone`](nohorny-server-standalone) | The app that reads the configuration and runs the server on its own. |
 | [`nohorny-frontend`](nohorny-frontend) | Solid 2 and Tailwind CSS app for statistics, request pages, and the admin panel. |
 
 For the tracking code, start with [`NoHornyEventBus`](nohorny-plugin/src/main/java/com/xpdustry/nohorny/client/NoHornyEventBus.java) and [`GroupCollector`](nohorny-plugin/src/main/java/com/xpdustry/nohorny/client/GroupCollector.java).
-For classification, start with [`ClassificationService`](nohorny-server/src/main/java/com/xpdustry/nohorny/server/ClassificationService.java).
+For the server, start with [`NoHornyServerImpl`](nohorny-server/src/main/java/com/xpdustry/nohorny/server/NoHornyServerImpl.java).
 
 ## Host the classification server
 
-Self-hosting lets you choose the classifier, manage API accounts, and control data retention.
-The standalone server includes the API, request pages, statistics, and an admin panel.
+> [!WARNING]
+> The server is being rewritten. On this branch it only answers `GET /api/health`, without classification, accounts or pages yet.
+> To self-host today, use the [4.0.0-beta.11 release](https://github.com/xpdustry/nohorny/tree/v4.0.0-beta.11#host-the-classification-server) and its instructions.
 
 ### Start the server
 
 Use Java 25 or later.
-The release JAR includes native libraries for Linux on x86_64 and ARM64, Windows on x86_64, and macOS on ARM64.
 
-1. Download `nohorny-server.jar` from the [latest release](https://github.com/xpdustry/nohorny/releases/latest).
-2. Run `java -jar nohorny-server.jar`.
-3. Open <http://127.0.0.1:8080> to see the classification counters.
-4. If Mindustry runs on the same machine, set the plugin's endpoint in its server console:
-
-   ```text
-   config nohorny-api-endpoint http://127.0.0.1:8080/api
-   ```
-
-The API listens on `127.0.0.1:8080` by default.
-For a remote plugin, put it behind a reverse proxy and use an endpoint such as `https://nohorny.example.com/api`.
-**Keep `/api` at the end** of the plugin's endpoint.
-
-The default ViT classifier downloads its ONNX model from Hugging Face on the first start and caches it in `.cached-models`.
-Allow that download to finish before connecting the plugin.
+1. Build `nohorny-server-standalone.jar`, see [Build and run locally](#build-and-run-locally).
+2. Run `java -jar nohorny-server-standalone.jar`.
+3. Check <http://127.0.0.1:8080/api/health>.
 
 <details>
 <summary>Run with Docker</summary>
 
-The published Docker image runs on Linux x86_64. Start it with:
-
 ```sh
+docker build -t nohorny-server .
 docker run -d --name nohorny-server \
 	-p 127.0.0.1:8080:8080 \
-	-e SERVER_ADDRESS=0.0.0.0 \
 	-v nohorny-data:/data \
-	ghcr.io/xpdustry/nohorny-server:4.0.0-beta.11
+	nohorny-server
 ```
 
-`SERVER_ADDRESS` lets the app accept traffic through Docker's port mapping.
-The mapping above keeps the port accessible only from the host.
-The `/data` volume keeps the database and images when you replace the container.
+The image listens on all the interfaces of its container, so the published port decides what the host exposes.
+The mapping above keeps it accessible only from the host.
+The `/data` volume keeps the database when you replace the container.
 
 </details>
 
 ### Configure the server
 
-See [`application.yaml`](nohorny-server/src/main/resources/application.yaml) for all defaults.
-Override settings with an `application.yaml` file in the working directory, environment variables, or JVM properties.
-For example, `SERVER_PORT=9090 java -jar nohorny-server.jar` changes the port.
-
-Set `nohorny.public-url` to the public address, such as `https://nohorny.example.com`, to include request page links in API responses and Discord alerts.
-Use the address **without `/api`** here.
-
-Set `nohorny.sentry.dsn` (or `NOHORNY_SENTRY_DSN`) to report the errors of the web pages to your Sentry project.
-Only the errors are reported, without cookies, user data, request identifiers or usernames.
-
-<details>
-<summary>Choose a classifier</summary>
-
-`nohorny.classifier.type` accepts `vit`, `sight-engine`, or an ordered list such as `[vit, sight-engine]`.
-With a list, the next classifier runs only if the previous one rates the image `NSFW`.
-This lets the local model filter out safe images before you pay for a SightEngine request.
-
-The default ViT model rates scores below `0.6` as `SAFE`, scores from `0.6` to below `0.9` as `WARN`, and scores of `0.9` or more as `NSFW`.
-Adjust `thresholds.warn` and `thresholds.nsfw` under `nohorny.classifier.vit` to change those boundaries.
-
-For another ONNX model, change the Hugging Face repository, revision, and file, or set `nohorny.classifier.vit.source.type` to `local` and provide `local.path`.
-The configured `labels` must match the model's output order, and `nsfw-label` must name its NSFW label.
-To convert a PyTorch model to ONNX, use the [Optimum exporter](https://huggingface.co/docs/optimum-onnx/onnx/usage_guides/export_a_model).
-
-To use SightEngine, set `SIGHT_ENGINE_USER` and `SIGHT_ENGINE_SECRET` and include `sight-engine` in the classifier list.
-
-</details>
-
-<details>
-<summary>Create admin and API accounts</summary>
-
-Set `NOHORNY_SECURITY_ADMIN_PASSWORD` before starting the server to create the initial admin account.
-Its username is `admin`, or the value of `NOHORNY_SECURITY_ADMIN_USERNAME`.
-Without a password, the server creates no initial admin.
-
-Sign in at `/admin` and open **Users** to create accounts and manage their passwords, admin access, and rate limits.
-Accounts without admin access can still authenticate to the classification API.
-The configured initial admin's password and admin role are restored on each start, so change its password in the server configuration.
-
-To connect the plugin with an API account, run these commands in the Mindustry server console:
-
-```text
-config nohorny-api-auth-value username:password
-config nohorny-api-auth-type BASIC
-```
-
-The standalone server uses *HTTP Basic authentication*.
-The plugin's `BEARER` option is for other APIs that accept tokens.
-
-</details>
-
-<details>
-<summary>Request pages, storage, and retention</summary>
-
-| Path | Purpose |
-| --- | --- |
-| `/` | Live classification counters. |
-| `/requests/{id}` | Result details and an image that stays blurred until revealed. |
-| `/privacy` | Data collection and retention information. |
-| `/admin` | Request review, account management and requester mappings for admins. |
-| `/api` | Base path for the API. |
-
-Request pages are public to **anyone with the link**, including the option to delete the image.
-The server stores submitted images for every rating, including `SAFE`.
-
-| Data | Setting | Default |
-| --- | --- | --- |
-| Database file | `nohorny.storage.database` | `database.sqlite` |
-| Image directory | `nohorny.storage.images` | `images` |
-| Image retention | `nohorny.requests.image-retention` | 14 days |
-| Request retention | `nohorny.requests.retention` | 90 days |
-
-File paths are relative to the working directory. The Docker image stores the database and images under `/data`.
-All-time classification counters remain after images and requests expire.
-
-</details>
-
-<details>
-<summary>Rate limits and reverse proxies</summary>
-
-The API's default limits are configured under `nohorny.rate-limit`:
-
-| Caller | Requests per minute | Shared by | Setting |
-| --- | ---: | --- | --- |
-| Anonymous client | 5 | One client address | `anonymous` |
-| Listed Mindustry server without an account | 60 | Servers in the same listed network | `mindustry` |
-| Account | 120 for new accounts | All addresses that use the account | `user` |
-
-`user` sets the default for new accounts. Change an existing account's limit in the admin panel.
-Local addresses (loopback, private and link-local, such as a Docker network) use the anonymous limit unless they authenticate with an account.
-Open **Settings** in the admin panel to map address ranges to a Mindustry network, an account, Local or Anonymous, such as `172.18.0.0/16` to your own network.
-A mapping applies to requests without an account, the most specific range wins, and **Apply** relabels the retained requests of its range.
-Set `anonymous` or `mindustry` to `0` to require an account for those callers.
-When rate-limited, the plugin waits and retries, up to three attempts per classification.
-
-For a reverse proxy, forward the whole host, including the pages and `/api`, and set:
+The server reads an optional `config.yaml` from the working directory, or the file given as its first argument:
 
 ```yaml
-server:
-  forward-headers-strategy: framework
+http:
+  host: 127.0.0.1
+  port: 8080
+data-directory: data
 ```
 
-The proxy must overwrite `Forwarded` and `X-Forwarded-*` headers so the server sees the client's address for rate limits.
-Keep the default `none` if clients connect directly.
-
-</details>
+Each key can be overridden by an environment variable named after it, like `NOHORNY_HTTP_PORT=9090` for `http.port`.
+The data directory holds the SQLite database.
 
 ## Develop
 
 ### Build and run locally
 
 Use a JDK 25 or later.
-**The plugin build needs only the JDK.** To build the server, also install Node.js 22.12 or later and [pnpm 12](https://pnpm.io).
+**The plugin and server builds need only the JDK.** To build the frontend, also install Node.js 22.12 or later and [pnpm 12](https://pnpm.io).
 
 Run these commands from the repository root:
 
 | Task | Command | Output |
 | --- | --- | --- |
 | Build the plugin | `./gradlew :nohorny-plugin:shadowJar` | `nohorny-plugin/build/libs/nohorny-plugin.jar` |
-| Build the server | `./gradlew :nohorny-server:bootJar` | `nohorny-server/build/libs/nohorny-server.jar` |
+| Build the server | `./gradlew :nohorny-server-standalone:shadowJar` | `nohorny-server-standalone/build/libs/nohorny-server-standalone.jar` |
+| Run the server | `./gradlew :nohorny-server-standalone:run` | Server at `127.0.0.1:8080`. |
 | Run Mindustry with the plugin | `./gradlew :nohorny-plugin:runMindustryServer` | Local sandbox server. |
 | Check the frontend | `./gradlew :nohorny-frontend:check` | Type and lint checks. |
 | Format Java and Gradle files | `./gradlew spotlessApply` | Formatted code and license headers. |
 
-The server build bundles the frontend.
-The image classifier comes prebuilt from [nohorny-natives](https://github.com/xpdustry/nohorny-natives).
-Run the resulting server JAR with `java -jar nohorny-server/build/libs/nohorny-server.jar`.
-
+The server does not serve the frontend for now, so the pages call routes that do not exist yet.
 For frontend work, start the Java server at `127.0.0.1:8080`, then run:
 
 ```sh
@@ -339,7 +229,6 @@ Vite proxies API and login requests to the Java server.
 Set `NOHORNY_BACKEND` to use a different backend address.
 
 To build the Docker image locally, run `docker build -t nohorny-server .`.
-The build handles Java and the frontend in separate stages.
 
 ### Integrate another Mindustry plugin
 

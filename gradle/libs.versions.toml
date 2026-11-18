@@ -19,7 +19,9 @@ jmh-generator = { module = "org.openjdk.jmh:jmh-generator-annprocess", version.r
 jetbrains-annotations = "org.jetbrains:annotations:26.1.0"
 sqlite-jdbc = "org.xerial:sqlite-jdbc:3.54.1.0"
 jackson-databind = { module = "tools.jackson.core:jackson-databind", version.ref = "jackson" }
+jackson-yaml = { module = "tools.jackson.dataformat:jackson-dataformat-yaml", version.ref = "jackson" }
 slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
+slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
 
 [plugins]
 spotless = "com.diffplug.spotless:8.11.0"

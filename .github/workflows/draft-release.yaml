@@ -60,4 +60,4 @@ jobs:
             --title "$TAG" \
             --notes-file notes.md \
             artifacts/nohorny-plugin.jar \
-            artifacts/nohorny-server.jar
+            artifacts/nohorny-server-standalone.jar
