@@ -1,0 +1,44 @@
+Nov 18, 2026 2:26:28 AM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[1m[90m[11-18-2026 02:26:28] [0m[94m[1m[I][0m [1m[94m1[0m mods loaded.[0m
+[1m[90m[11-18-2026 02:26:28] [0m[94m[1m[I][0m Server loaded. Type [1m[94m'help'[0m for help.[0m
+>   [1m[90m[11-18-2026 02:26:28] [0m[94m[1m[I][0m Found [1m[94m1[0m command-line arguments to parse.[0m
+>   [1m[90m[11-18-2026 02:26:28] [0m[94m[1m[I][0m Loading map...[0m
+>   [1m[90m[11-18-2026 02:26:28] [0m[94m[1m[I][0m Map loaded.[0m
+>   [1m[90m[11-18-2026 02:26:28] [0m[94m[1m[I][0m Opened a server on port [1m[94m6567[0m.[0m
+> SPIKE JVM 25.0.5+8-LTS args=[-Xms128m, -Xmx512m, --enable-native-access=ALL-UNNAMED, -Djava.awt.headless=true, -Djava.io.tmpdir=/home/user/work/nohorny-spike/source/build/runtime/native-tmp, -Dspike.work=/home/user/work/nohorny-spike/source/build/runtime, -Dspike.childFirst=false] hosted=true pluginLoader=mindustry.core.Platform$1@604357a5 parent=mindustry.mod.ModClassLoader@355ef218
+SPIKE CLASS parent org.sqlite.SQLiteDataSource ABSENT
+SPIKE CLASS parent org.sqlite.SQLiteConfig ABSENT
+SPIKE CLASS parent tools.jackson.databind.json.JsonMapper ABSENT
+SPIKE CLASS parent com.fasterxml.jackson.annotation.JsonCreator ABSENT
+SPIKE CLASS parent org.flywaydb.core.Flyway ABSENT
+SPIKE CLASS parent org.bouncycastle.jce.provider.BouncyCastleProvider ABSENT
+SPIKE CLASS parent io.github.bucket4j.Bucket ABSENT
+SPIKE CLASS parent com.github.benmanes.caffeine.cache.Caffeine ABSENT
+SPIKE CLASS parent com.zaxxer.hikari.HikariDataSource ABSENT
+SPIKE CLASS parent org.slf4j.LoggerFactory ABSENT
+SPIKE MEMORY before-child VmRSS:	  225816 kB heap-used-MiB=22.132965087890625 heap-committed-MiB=128.0
+SPIKE MAPS before-child []
+SPIKE CLASS child org.sqlite.SQLiteDataSource ABSENT
+SPIKE CLASS child org.sqlite.SQLiteConfig ABSENT
+SPIKE CLASS child tools.jackson.databind.json.JsonMapper loader=spike.SpikePlugin$1@3ac25b83 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/jackson-databind-3.1.7.jar
+SPIKE CLASS child com.fasterxml.jackson.annotation.JsonCreator loader=spike.SpikePlugin$1@3ac25b83 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/jackson-annotations-2.21.jar
+SPIKE CLASS child org.flywaydb.core.Flyway loader=spike.SpikePlugin$1@3ac25b83 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/flyway-core-12.4.0.jar
+SPIKE CLASS child org.bouncycastle.jce.provider.BouncyCastleProvider loader=spike.SpikePlugin$1@3ac25b83 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/bcprov-jdk18on-1.86.jar
+SPIKE CLASS child io.github.bucket4j.Bucket loader=spike.SpikePlugin$1@3ac25b83 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/bucket4j_jdk17-core-8.22.0.jar
+SPIKE CLASS child com.github.benmanes.caffeine.cache.Caffeine loader=spike.SpikePlugin$1@3ac25b83 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/caffeine-3.2.4.jar
+SPIKE CLASS child com.zaxxer.hikari.HikariDataSource loader=spike.SpikePlugin$1@3ac25b83 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/HikariCP-7.0.2.jar
+SPIKE CLASS child org.slf4j.LoggerFactory loader=spike.SpikePlugin$1@3ac25b83 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/slf4j-api-2.0.20.jar
+java.lang.NoClassDefFoundError: org/sqlite/SQLiteConfig
+	at spike.server.Embedded.dependencies(Embedded.java:63)
+	at spike.server.Embedded.start(Embedded.java:38)
+	at spike.SpikePlugin.run(SpikePlugin.java:73)
+	at spike.SpikePlugin.lambda$init$0(SpikePlugin.java:32)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.ClassNotFoundException: org.sqlite.SQLiteConfig
+	at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:377)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:557)
+	at spike.SpikePlugin$1.loadClass(SpikePlugin.java:124)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	... 5 more
+SPIKE FAILED

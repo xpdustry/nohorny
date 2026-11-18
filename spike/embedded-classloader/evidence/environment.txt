@@ -1,0 +1,69 @@
+Linux box-node-097f02a59935d649 6.8.0-117-generic #117-Ubuntu SMP PREEMPT_DYNAMIC Tue May  5 19:26:24 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           52 bits physical, 57 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD EPYC 9455 48-Core Processor
+CPU family:                              26
+Model:                                   2
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+Stepping:                                1
+BogoMIPS:                                6290.54
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw perfctr_core ssbd ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload vgif vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid movdiri movdir64b fsrm avx512_vp2intersect flush_l1d arch_capabilities srso_user_kernel_no
+Virtualization:                          AMD-V
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               256 KiB (4 instances)
+L1i cache:                               256 KiB (4 instances)
+L2 cache:                                2 MiB (4 instances)
+L3 cache:                                64 MiB (4 instances)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP disabled; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+               total        used        free      shared  buff/cache   available
+Mem:      8326070272  1259782144  1081356288     1433600  6308298752  7066288128
+Swap:     2147479552           0  2147479552
+openjdk version "25.0.5" 2026-10-20 LTS
+OpenJDK Runtime Environment Temurin-25.0.5+8 (build 25.0.5+8-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5+8 (build 25.0.5+8-LTS, mixed mode, sharing)
+a0b87ebe250520a92e590a48e312d2dd157a1686f1341f053cfaa77c0fa40b1b  build/tools/mindustry.jar
+92255102a032d2099331a9e8d8f66f60ab872b23e416108593b850f844db58af  build/tools/sql4md-sqlite.jar
+2af190b300cbb0b35e248ccf5f4a06b6072030aeb3da7a98ec73abe5b4cb371f  build/runtime/cache/bcprov-jdk18on-1.86.jar
+b52fcb9d7f05c6fa1155429eb6d069670d708bbefc26120deef9eb8dc348d5b9  build/runtime/cache/bucket4j_jdk17-core-8.22.0.jar
+9d9d2cfd681fd9272ded3d27c9930db12f89f732345975aa113ebc223bbf1224  build/runtime/cache/caffeine-3.2.4.jar
+3b1003e51b8ae56fdbd7c71073e81d1683b97e6c4dff5a9151164d59b769d13c  build/runtime/cache/error_prone_annotations-2.49.0.jar
+c3f93df1f3e0c9d14652adb5ade97401f2ede503859ac693c2af5c06e2797799  build/runtime/cache/flyway-core-12.4.0.jar
+f1e612fa27345be3107a85431e8a8aeb205c15364ab2f2d411e40a9d7bb08095  build/runtime/cache/HikariCP-7.0.2.jar
+53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b  build/runtime/cache/jackson-annotations-2.21.jar
+7608c367fd8a92666d28711519599543c180298259963184ce04d2947a8f71e7  build/runtime/cache/jackson-core-3.1.7.jar
+48c781de87e2016e1f0d973748a27130f11643e7ac080173f40e2d9669d84be3  build/runtime/cache/jackson-databind-3.1.7.jar
+070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66  build/runtime/cache/jspecify-1.0.1.jar
+7b6483a925911270cc78baf6e2c1c01e8966b8a0a2513c5fde750c53710dd9dd  build/runtime/cache/nohorny-natives-0.1.0.jar
+7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439  build/runtime/cache/slf4j-api-2.0.20.jar
+8e701404786a4f87219d39d4853c86dfe4e86ae99376a39749df6c08e75022e0  build/runtime/cache/slf4j-simple-2.0.20.jar
+edf335fa01a597a65e339ca953609b3741477470e20aa3e683a0bdde104d8471  build/runtime/model_fp16.onnx
+c82306a8dae349bc11548fcc8822e553855d6e1e320a9639ec525e4ed1a0a1de  build/runtime/test.jpg
+artifactId=sqlite-jdbc
+groupId=org.xerial
+version=3.53.4.0

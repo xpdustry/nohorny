@@ -1,0 +1,45 @@
+IMAGE eclipse-temurin:21-jre
+21-jre: Pulling from library/eclipse-temurin
+Digest: sha256:ca73b4d3961703d6d7830a4361f49ef0478f8f28b39defc07bb72f4cc7f834f6
+Status: Image is up to date for eclipse-temurin:21-jre
+docker.io/library/eclipse-temurin:21-jre
+eclipse-temurin@sha256:ca73b4d3961703d6d7830a4361f49ef0478f8f28b39defc07bb72f4cc7f834f6
+jdk.httpserver@21.0.13
+IMAGE eclipse-temurin:21-jdk
+21-jdk: Pulling from library/eclipse-temurin
+Digest: sha256:db5cc6341a1d7bc40cdb51e1f0d9824f3bb2cc8107d29da421dc4df7d11f05f1
+Status: Image is up to date for eclipse-temurin:21-jdk
+docker.io/library/eclipse-temurin:21-jdk
+eclipse-temurin@sha256:db5cc6341a1d7bc40cdb51e1f0d9824f3bb2cc8107d29da421dc4df7d11f05f1
+jdk.httpserver@21.0.13
+IMAGE eclipse-temurin:25-jre
+25-jre: Pulling from library/eclipse-temurin
+Digest: sha256:945247f9d092703e0c6be92243ef3c51640229e23ab34d353c8dcdc73e6cd4e6
+Status: Image is up to date for eclipse-temurin:25-jre
+docker.io/library/eclipse-temurin:25-jre
+eclipse-temurin@sha256:945247f9d092703e0c6be92243ef3c51640229e23ab34d353c8dcdc73e6cd4e6
+jdk.httpserver@25.0.5
+IMAGE eclipse-temurin:25-jdk
+25-jdk: Pulling from library/eclipse-temurin
+Digest: sha256:884a2f8692cc1e2c7e21f95914adf0ae0eafee9a7eb663a12169cc44468256ec
+Status: Image is up to date for eclipse-temurin:25-jdk
+docker.io/library/eclipse-temurin:25-jdk
+eclipse-temurin@sha256:884a2f8692cc1e2c7e21f95914adf0ae0eafee9a7eb663a12169cc44468256ec
+jdk.httpserver@25.0.5
+IMAGE ghcr.io/pterodactyl/yolks:java_21
+java_21: Pulling from pterodactyl/yolks
+Digest: sha256:df24714fda940254191d3f4c86952624dbdd9ea1577f0364d94f0b7d1cde7172
+Status: Image is up to date for ghcr.io/pterodactyl/yolks:java_21
+ghcr.io/pterodactyl/yolks:java_21
+ghcr.io/pterodactyl/yolks@sha256:df24714fda940254191d3f4c86952624dbdd9ea1577f0364d94f0b7d1cde7172
+jdk.httpserver@21.0.13
+IMAGE ghcr.io/pterodactyl/yolks:java_25
+java_25: Pulling from pterodactyl/yolks
+39f5f54446fb: Pulling fs layer
+ab8ed82d68d4: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+Digest: sha256:c687f099c41bfcad67ffc9f21cac64619e14bccd21404e9305c55f7c1a4d7ba9
+Status: Downloaded newer image for ghcr.io/pterodactyl/yolks:java_25
+ghcr.io/pterodactyl/yolks:java_25
+ghcr.io/pterodactyl/yolks@sha256:c687f099c41bfcad67ffc9f21cac64619e14bccd21404e9305c55f7c1a4d7ba9
+jdk.httpserver@25.0.5

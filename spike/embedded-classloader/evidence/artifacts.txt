@@ -1,0 +1,13 @@
+nohorny-natives-0.1.0.jar	https://maven.xpdustry.com/releases/com/xpdustry/nohorny-natives/0.1.0/nohorny-natives-0.1.0.jar
+jspecify-1.0.1.jar	https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar
+jackson-databind-3.1.7.jar	https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-databind/3.1.7/jackson-databind-3.1.7.jar
+jackson-annotations-2.21.jar	https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar
+jackson-core-3.1.7.jar	https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-core/3.1.7/jackson-core-3.1.7.jar
+flyway-core-12.4.0.jar	https://repo.maven.apache.org/maven2/org/flywaydb/flyway-core/12.4.0/flyway-core-12.4.0.jar
+bcprov-jdk18on-1.86.jar	https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.86/bcprov-jdk18on-1.86.jar
+bucket4j_jdk17-core-8.22.0.jar	https://repo.maven.apache.org/maven2/com/bucket4j/bucket4j_jdk17-core/8.22.0/bucket4j_jdk17-core-8.22.0.jar
+caffeine-3.2.4.jar	https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.2.4/caffeine-3.2.4.jar
+error_prone_annotations-2.49.0.jar	https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.49.0/error_prone_annotations-2.49.0.jar
+HikariCP-7.0.2.jar	https://repo.maven.apache.org/maven2/com/zaxxer/HikariCP/7.0.2/HikariCP-7.0.2.jar
+slf4j-api-2.0.20.jar	https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar
+slf4j-simple-2.0.20.jar	https://repo.maven.apache.org/maven2/org/slf4j/slf4j-simple/2.0.20/slf4j-simple-2.0.20.jar

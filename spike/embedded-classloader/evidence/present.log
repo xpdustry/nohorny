@@ -1,0 +1,176 @@
+Nov 18, 2026 2:27:29 AM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[1m[90m[11-18-2026 02:27:29] [0m[94m[1m[I][0m [1m[94m2[0m mods loaded.[0m
+[1m[90m[11-18-2026 02:27:29] [0m[94m[1m[I][0m Loaded the [1m[94msqlite[0m JDBC driver[0m
+[1m[90m[11-18-2026 02:27:29] [0m[94m[1m[I][0m Server loaded. Type [1m[94m'help'[0m for help.[0m
+>   [1m[90m[11-18-2026 02:27:29] [0m[94m[1m[I][0m Found [1m[94m1[0m command-line arguments to parse.[0m
+>   [1m[90m[11-18-2026 02:27:29] [0m[94m[1m[I][0m Loading map...[0m
+>   [1m[90m[11-18-2026 02:27:29] [0m[94m[1m[I][0m Map loaded.[0m
+>   [1m[90m[11-18-2026 02:27:29] [0m[94m[1m[I][0m Opened a server on port [1m[94m6567[0m.[0m
+> SPIKE JVM 25.0.5+8-LTS args=[-Xms128m, -Xmx512m, --enable-native-access=ALL-UNNAMED, -Djava.awt.headless=true, -Djava.io.tmpdir=/home/user/work/nohorny-spike/source/build/runtime/native-tmp, -Dspike.work=/home/user/work/nohorny-spike/source/build/runtime, -Dspike.childFirst=false] hosted=true pluginLoader=mindustry.core.Platform$1@70956750 parent=mindustry.mod.ModClassLoader@74101085
+SPIKE CLASS parent org.sqlite.SQLiteDataSource loader=mindustry.core.Platform$1@5251dc09 source=file:/home/user/work/nohorny-spike/source/build/run-present/config/mods/sql4md-sqlite.jar
+SPIKE CLASS parent org.sqlite.SQLiteConfig loader=mindustry.core.Platform$1@5251dc09 source=file:/home/user/work/nohorny-spike/source/build/run-present/config/mods/sql4md-sqlite.jar
+SPIKE CLASS parent tools.jackson.databind.json.JsonMapper ABSENT
+SPIKE CLASS parent com.fasterxml.jackson.annotation.JsonCreator ABSENT
+SPIKE CLASS parent org.flywaydb.core.Flyway ABSENT
+SPIKE CLASS parent org.bouncycastle.jce.provider.BouncyCastleProvider ABSENT
+SPIKE CLASS parent io.github.bucket4j.Bucket ABSENT
+SPIKE CLASS parent com.github.benmanes.caffeine.cache.Caffeine ABSENT
+SPIKE CLASS parent com.zaxxer.hikari.HikariDataSource ABSENT
+SPIKE CLASS parent org.slf4j.LoggerFactory ABSENT
+SPIKE DOWNLOAD https://maven.xpdustry.com/releases/com/xpdustry/nohorny-natives/0.1.0/nohorny-natives-0.1.0.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-databind/3.1.7/jackson-databind-3.1.7.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-core/3.1.7/jackson-core-3.1.7.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/org/flywaydb/flyway-core/12.4.0/flyway-core-12.4.0.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.86/bcprov-jdk18on-1.86.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/com/bucket4j/bucket4j_jdk17-core/8.22.0/bucket4j_jdk17-core-8.22.0.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.2.4/caffeine-3.2.4.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.49.0/error_prone_annotations-2.49.0.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/com/zaxxer/HikariCP/7.0.2/HikariCP-7.0.2.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar
+SPIKE DOWNLOAD https://repo.maven.apache.org/maven2/org/slf4j/slf4j-simple/2.0.20/slf4j-simple-2.0.20.jar
+SPIKE MEMORY before-child VmRSS:	  255548 kB heap-used-MiB=23.647300720214844 heap-committed-MiB=128.0
+SPIKE MAPS before-child []
+SPIKE CLASS child org.sqlite.SQLiteDataSource loader=mindustry.core.Platform$1@5251dc09 source=file:/home/user/work/nohorny-spike/source/build/run-present/config/mods/sql4md-sqlite.jar
+SPIKE CLASS child org.sqlite.SQLiteConfig loader=mindustry.core.Platform$1@5251dc09 source=file:/home/user/work/nohorny-spike/source/build/run-present/config/mods/sql4md-sqlite.jar
+SPIKE CLASS child tools.jackson.databind.json.JsonMapper loader=spike.SpikePlugin$1@4e2aef02 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/jackson-databind-3.1.7.jar
+SPIKE CLASS child com.fasterxml.jackson.annotation.JsonCreator loader=spike.SpikePlugin$1@4e2aef02 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/jackson-annotations-2.21.jar
+SPIKE CLASS child org.flywaydb.core.Flyway loader=spike.SpikePlugin$1@4e2aef02 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/flyway-core-12.4.0.jar
+SPIKE CLASS child org.bouncycastle.jce.provider.BouncyCastleProvider loader=spike.SpikePlugin$1@4e2aef02 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/bcprov-jdk18on-1.86.jar
+SPIKE CLASS child io.github.bucket4j.Bucket loader=spike.SpikePlugin$1@4e2aef02 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/bucket4j_jdk17-core-8.22.0.jar
+SPIKE CLASS child com.github.benmanes.caffeine.cache.Caffeine loader=spike.SpikePlugin$1@4e2aef02 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/caffeine-3.2.4.jar
+SPIKE CLASS child com.zaxxer.hikari.HikariDataSource loader=spike.SpikePlugin$1@4e2aef02 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/HikariCP-7.0.2.jar
+SPIKE CLASS child org.slf4j.LoggerFactory loader=spike.SpikePlugin$1@4e2aef02 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/slf4j-api-2.0.20.jar
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+[embedded-spike] INFO com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.sqlite.jdbc4.JDBC4Connection@66638132
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+SPIKE SQLITE version=3.53.4.0 journal=wal source=file:/home/user/work/nohorny-spike/source/build/run-present/config/mods/sql4md-sqlite.jar
+[embedded-spike] INFO org.flywaydb.core.FlywayExecutor - Database: jdbc:sqlite:/home/user/work/nohorny-spike/source/build/runtime/spike.db (SQLite 3.53)
+[embedded-spike] INFO org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory - Schema history table "main"."flyway_schema_history" does not exist yet
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbValidate - Successfully validated 1 migration (execution time 00:00.004s)
+[embedded-spike] INFO org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory - Creating Schema History table "main"."flyway_schema_history" ...
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbMigrate - Current version of schema "main": << Empty Schema >>
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbMigrate - Migrating schema "main" to version "1 - Spike"
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbMigrate - Successfully applied 1 migration to schema "main", now at version v1 (execution time 00:00.001s)
+SPIKE FLYWAY migrations=1
+SPIKE SQLITE rows=1
+SPIKE JACKSON {"ok":true}
+SPIKE CAFFEINE true
+SPIKE BUCKET4J true/false
+SPIKE BOUNCYCASTLE argon2-bytes=32
+SPIKE MEMORY before-native VmRSS:	  303272 kB heap-used-MiB=31.13581085205078 heap-committed-MiB=128.0
+SPIKE MAPS before-native []
+SPIKE native-model-load-ms=414.777
+SPIKE HTTP /127.0.0.1:18080 status=200 body=ok module=jdk.httpserver
+SPIKE first-start-ms=1031.678
+SPIKE MEMORY after-model VmRSS:	  908672 kB heap-used-MiB=31.924118041992188 heap-committed-MiB=128.0
+SPIKE MAPS after-model [/home/user/work/nohorny-spike/source/build/runtime/native-tmp/nohorny-16378917604693156539-libnohorny.so]
+SPIKE infer=1 ms=264.009 scores=[0.9977626, 0.0022373674]
+SPIKE infer=2 ms=89.079 scores=[0.9977626, 0.0022373674]
+SPIKE infer=3 ms=84.671 scores=[0.9977626, 0.0022373674]
+SPIKE infer=4 ms=85.073 scores=[0.9977626, 0.0022373674]
+SPIKE infer=5 ms=84.512 scores=[0.9977626, 0.0022373674]
+SPIKE infer=6 ms=87.075 scores=[0.9977626, 0.0022373674]
+SPIKE infer=7 ms=87.052 scores=[0.9977626, 0.0022373674]
+SPIKE infer=8 ms=86.695 scores=[0.9977626, 0.0022373674]
+SPIKE infer=9 ms=86.369 scores=[0.9977626, 0.0022373674]
+SPIKE infer=10 ms=86.525 scores=[0.9977626, 0.0022373674]
+SPIKE infer=11 ms=86.393 scores=[0.9977626, 0.0022373674]
+SPIKE infer=12 ms=88.243 scores=[0.9977626, 0.0022373674]
+SPIKE infer=13 ms=84.569 scores=[0.9977626, 0.0022373674]
+SPIKE infer=14 ms=86.919 scores=[0.9977626, 0.0022373674]
+SPIKE infer=15 ms=85.674 scores=[0.9977626, 0.0022373674]
+SPIKE infer=16 ms=85.930 scores=[0.9977626, 0.0022373674]
+SPIKE infer=17 ms=86.903 scores=[0.9977626, 0.0022373674]
+SPIKE infer=18 ms=86.266 scores=[0.9977626, 0.0022373674]
+SPIKE infer=19 ms=95.455 scores=[0.9977626, 0.0022373674]
+SPIKE infer=20 ms=88.955 scores=[0.9977626, 0.0022373674]
+SPIKE infer=21 ms=88.690 scores=[0.9977626, 0.0022373674]
+SPIKE infer=22 ms=87.216 scores=[0.9977626, 0.0022373674]
+SPIKE infer=23 ms=94.885 scores=[0.9977626, 0.0022373674]
+SPIKE infer=24 ms=87.756 scores=[0.9977626, 0.0022373674]
+SPIKE infer=25 ms=89.918 scores=[0.9977626, 0.0022373674]
+SPIKE infer=26 ms=86.875 scores=[0.9977626, 0.0022373674]
+SPIKE infer=27 ms=94.778 scores=[0.9977626, 0.0022373674]
+SPIKE infer=28 ms=86.166 scores=[0.9977626, 0.0022373674]
+SPIKE infer=29 ms=87.773 scores=[0.9977626, 0.0022373674]
+SPIKE infer=30 ms=97.980 scores=[0.9977626, 0.0022373674]
+SPIKE infer=31 ms=86.759 scores=[0.9977626, 0.0022373674]
+SPIKE infer=32 ms=85.704 scores=[0.9977626, 0.0022373674]
+SPIKE infer=33 ms=85.598 scores=[0.9977626, 0.0022373674]
+SPIKE infer=34 ms=86.243 scores=[0.9977626, 0.0022373674]
+SPIKE infer=35 ms=85.672 scores=[0.9977626, 0.0022373674]
+SPIKE infer=36 ms=86.194 scores=[0.9977626, 0.0022373674]
+SPIKE infer=37 ms=84.089 scores=[0.9977626, 0.0022373674]
+SPIKE infer=38 ms=84.421 scores=[0.9977626, 0.0022373674]
+SPIKE infer=39 ms=83.209 scores=[0.9977626, 0.0022373674]
+SPIKE infer=40 ms=83.982 scores=[0.9977626, 0.0022373674]
+SPIKE infer=41 ms=83.971 scores=[0.9977626, 0.0022373674]
+SPIKE infer=42 ms=83.920 scores=[0.9977626, 0.0022373674]
+SPIKE infer=43 ms=83.848 scores=[0.9977626, 0.0022373674]
+SPIKE infer=44 ms=83.688 scores=[0.9977626, 0.0022373674]
+SPIKE infer=45 ms=83.753 scores=[0.9977626, 0.0022373674]
+SPIKE infer=46 ms=92.386 scores=[0.9977626, 0.0022373674]
+SPIKE infer=47 ms=85.631 scores=[0.9977626, 0.0022373674]
+SPIKE infer=48 ms=85.435 scores=[0.9977626, 0.0022373674]
+SPIKE infer=49 ms=107.008 scores=[0.9977626, 0.0022373674]
+SPIKE infer=50 ms=97.384 scores=[0.9977626, 0.0022373674]
+SPIKE MEMORY after-50 VmRSS:	 1101424 kB heap-used-MiB=31.96331787109375 heap-committed-MiB=128.0
+SPIKE MAPS after-50 [/home/user/work/nohorny-spike/source/build/runtime/native-tmp/nohorny-16378917604693156539-libnohorny.so]
+SPIKE inference-ms first=264.009 mean=91.146 p50=86.369 p95=97.980 min=83.209 max=264.009
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+SPIKE MEMORY after-stop VmRSS:	 1063656 kB heap-used-MiB=31.96502685546875 heap-committed-MiB=128.0
+SPIKE MAPS after-stop [/home/user/work/nohorny-spike/source/build/runtime/native-tmp/nohorny-16378917604693156539-libnohorny.so]
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+[embedded-spike] INFO com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.sqlite.jdbc4.JDBC4Connection@45ea53da
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+SPIKE SQLITE version=3.53.4.0 journal=wal source=file:/home/user/work/nohorny-spike/source/build/run-present/config/mods/sql4md-sqlite.jar
+[embedded-spike] INFO org.flywaydb.core.FlywayExecutor - Database: jdbc:sqlite:/home/user/work/nohorny-spike/source/build/runtime/spike.db (SQLite 3.53)
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbValidate - Successfully validated 1 migration (execution time 00:00.002s)
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbMigrate - Current version of schema "main": 1
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbMigrate - Schema "main" is up to date. No migration necessary.
+SPIKE FLYWAY migrations=0
+SPIKE SQLITE rows=2
+SPIKE JACKSON {"ok":true}
+SPIKE CAFFEINE true
+SPIKE BUCKET4J true/false
+SPIKE BOUNCYCASTLE argon2-bytes=32
+SPIKE MEMORY before-native VmRSS:	 1064320 kB heap-used-MiB=31.98401641845703 heap-committed-MiB=128.0
+SPIKE MAPS before-native [/home/user/work/nohorny-spike/source/build/runtime/native-tmp/nohorny-16378917604693156539-libnohorny.so]
+SPIKE native-model-load-ms=165.842
+SPIKE HTTP /127.0.0.1:18080 status=200 body=ok module=jdk.httpserver
+SPIKE same-loader-restart scores=[0.9977626, 0.0022373674]
+SPIKE MEMORY same-loader-restarted VmRSS:	 1108500 kB heap-used-MiB=31.021286010742188 heap-committed-MiB=128.0
+SPIKE MAPS same-loader-restarted [/home/user/work/nohorny-spike/source/build/runtime/native-tmp/nohorny-16378917604693156539-libnohorny.so]
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+SPIKE second-loader distinct-native-class=true
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+[embedded-spike] INFO com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection org.sqlite.jdbc4.JDBC4Connection@4faee952
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+SPIKE SQLITE version=3.53.4.0 journal=wal source=file:/home/user/work/nohorny-spike/source/build/run-present/config/mods/sql4md-sqlite.jar
+[embedded-spike] INFO org.flywaydb.core.FlywayExecutor - Database: jdbc:sqlite:/home/user/work/nohorny-spike/source/build/runtime/spike.db (SQLite 3.53)
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbValidate - Successfully validated 1 migration (execution time 00:00.005s)
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbMigrate - Current version of schema "main": 1
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbMigrate - Schema "main" is up to date. No migration necessary.
+SPIKE FLYWAY migrations=0
+SPIKE SQLITE rows=3
+SPIKE JACKSON {"ok":true}
+SPIKE CAFFEINE true
+SPIKE BUCKET4J true/false
+SPIKE BOUNCYCASTLE argon2-bytes=32
+SPIKE MEMORY before-native VmRSS:	 1076836 kB heap-used-MiB=34.615074157714844 heap-committed-MiB=128.0
+SPIKE MAPS before-native [/home/user/work/nohorny-spike/source/build/runtime/native-tmp/nohorny-16378917604693156539-libnohorny.so]
+SPIKE native-model-load-ms=133.872
+SPIKE HTTP /127.0.0.1:18080 status=200 body=ok module=jdk.httpserver
+SPIKE second-loader-restart scores=[0.9977626, 0.0022373674]
+SPIKE MEMORY second-loader-restarted VmRSS:	 1130372 kB heap-used-MiB=34.659820556640625 heap-committed-MiB=128.0
+SPIKE MAPS second-loader-restarted [/home/user/work/nohorny-spike/source/build/runtime/native-tmp/nohorny-7545920868469945580-libnohorny.so, /home/user/work/nohorny-spike/source/build/runtime/native-tmp/nohorny-16378917604693156539-libnohorny.so]
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown initiated...
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown completed.
+SPIKE MEMORY after-loaders-closed VmRSS:	 1086044 kB heap-used-MiB=34.15178680419922 heap-committed-MiB=128.0
+SPIKE MAPS after-loaders-closed [/home/user/work/nohorny-spike/source/build/runtime/native-tmp/nohorny-7545920868469945580-libnohorny.so, /home/user/work/nohorny-spike/source/build/runtime/native-tmp/nohorny-16378917604693156539-libnohorny.so]
+SPIKE COMPLETE

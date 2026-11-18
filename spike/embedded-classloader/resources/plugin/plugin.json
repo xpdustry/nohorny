@@ -1,0 +1,9 @@
+{
+  "name": "embedded-spike",
+  "main": "spike.SpikePlugin",
+  "version": "1",
+  "minGameVersion": "159",
+  "java": true,
+  "hidden": true,
+  "softDependencies": ["sql4md-sqlite"]
+}

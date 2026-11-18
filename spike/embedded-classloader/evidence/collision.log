@@ -1,0 +1,53 @@
+Nov 18, 2026 2:26:32 AM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[1m[90m[11-18-2026 02:26:32] [0m[94m[1m[I][0m [1m[94m3[0m mods loaded.[0m
+[1m[90m[11-18-2026 02:26:32] [0m[94m[1m[I][0m Loaded the [1m[94msqlite[0m JDBC driver[0m
+[1m[90m[11-18-2026 02:26:32] [0m[94m[1m[I][0m Server loaded. Type [1m[94m'help'[0m for help.[0m
+>   [1m[90m[11-18-2026 02:26:32] [0m[94m[1m[I][0m Found [1m[94m1[0m command-line arguments to parse.[0m
+>   [1m[90m[11-18-2026 02:26:32] [0m[94m[1m[I][0m Loading map...[0m
+>   [1m[90m[11-18-2026 02:26:32] [0m[94m[1m[I][0m Map loaded.[0m
+>   [1m[90m[11-18-2026 02:26:32] [0m[94m[1m[I][0m Opened a server on port [1m[94m6567[0m.[0m
+> SPIKE JVM 25.0.5+8-LTS args=[-Xms128m, -Xmx512m, --enable-native-access=ALL-UNNAMED, -Djava.awt.headless=true, -Djava.io.tmpdir=/home/user/work/nohorny-spike/source/build/runtime/native-tmp, -Dspike.work=/home/user/work/nohorny-spike/source/build/runtime, -Dspike.childFirst=false] hosted=true pluginLoader=mindustry.core.Platform$1@68cf845c parent=mindustry.mod.ModClassLoader@4faf6de9
+SPIKE CLASS parent org.sqlite.SQLiteDataSource loader=mindustry.core.Platform$1@6aa3296 source=file:/home/user/work/nohorny-spike/source/build/run-collision/config/mods/sql4md-sqlite.jar
+SPIKE CLASS parent org.sqlite.SQLiteConfig loader=mindustry.core.Platform$1@6aa3296 source=file:/home/user/work/nohorny-spike/source/build/run-collision/config/mods/sql4md-sqlite.jar
+SPIKE CLASS parent tools.jackson.databind.json.JsonMapper ABSENT
+SPIKE CLASS parent com.fasterxml.jackson.annotation.JsonCreator ABSENT
+SPIKE CLASS parent org.flywaydb.core.Flyway ABSENT
+SPIKE CLASS parent org.bouncycastle.jce.provider.BouncyCastleProvider ABSENT
+SPIKE CLASS parent io.github.bucket4j.Bucket loader=mindustry.core.Platform$1@16439357 source=file:/home/user/work/nohorny-spike/source/build/run-collision/config/mods/foreign-plugin.jar
+SPIKE CLASS parent com.github.benmanes.caffeine.cache.Caffeine ABSENT
+SPIKE CLASS parent com.zaxxer.hikari.HikariDataSource ABSENT
+SPIKE CLASS parent org.slf4j.LoggerFactory ABSENT
+SPIKE MEMORY before-child VmRSS:	  241264 kB heap-used-MiB=22.402175903320312 heap-committed-MiB=128.0
+SPIKE MAPS before-child []
+SPIKE CLASS child org.sqlite.SQLiteDataSource loader=mindustry.core.Platform$1@6aa3296 source=file:/home/user/work/nohorny-spike/source/build/run-collision/config/mods/sql4md-sqlite.jar
+SPIKE CLASS child org.sqlite.SQLiteConfig loader=mindustry.core.Platform$1@6aa3296 source=file:/home/user/work/nohorny-spike/source/build/run-collision/config/mods/sql4md-sqlite.jar
+SPIKE CLASS child tools.jackson.databind.json.JsonMapper loader=spike.SpikePlugin$1@6e534cb8 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/jackson-databind-3.1.7.jar
+SPIKE CLASS child com.fasterxml.jackson.annotation.JsonCreator loader=spike.SpikePlugin$1@6e534cb8 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/jackson-annotations-2.21.jar
+SPIKE CLASS child org.flywaydb.core.Flyway loader=spike.SpikePlugin$1@6e534cb8 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/flyway-core-12.4.0.jar
+SPIKE CLASS child org.bouncycastle.jce.provider.BouncyCastleProvider loader=spike.SpikePlugin$1@6e534cb8 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/bcprov-jdk18on-1.86.jar
+SPIKE CLASS child io.github.bucket4j.Bucket loader=mindustry.core.Platform$1@16439357 source=file:/home/user/work/nohorny-spike/source/build/run-collision/config/mods/foreign-plugin.jar
+SPIKE CLASS child com.github.benmanes.caffeine.cache.Caffeine loader=spike.SpikePlugin$1@6e534cb8 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/caffeine-3.2.4.jar
+SPIKE CLASS child com.zaxxer.hikari.HikariDataSource loader=spike.SpikePlugin$1@6e534cb8 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/HikariCP-7.0.2.jar
+SPIKE CLASS child org.slf4j.LoggerFactory loader=spike.SpikePlugin$1@6e534cb8 source=file:/home/user/work/nohorny-spike/source/build/runtime/cache/slf4j-api-2.0.20.jar
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+[embedded-spike] INFO com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.sqlite.jdbc4.JDBC4Connection@5f0ac2d1
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+SPIKE SQLITE version=3.53.4.0 journal=wal source=file:/home/user/work/nohorny-spike/source/build/run-collision/config/mods/sql4md-sqlite.jar
+[embedded-spike] INFO org.flywaydb.core.FlywayExecutor - Database: jdbc:sqlite:/home/user/work/nohorny-spike/source/build/runtime/spike.db (SQLite 3.53)
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbValidate - Successfully validated 1 migration (execution time 00:00.008s)
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbMigrate - Current version of schema "main": 1
+[embedded-spike] INFO org.flywaydb.core.internal.command.DbMigrate - Schema "main" is up to date. No migration necessary.
+SPIKE FLYWAY migrations=0
+SPIKE SQLITE rows=7
+SPIKE JACKSON {"ok":true}
+SPIKE CAFFEINE true
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+[embedded-spike] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+java.lang.NoSuchMethodError: 'io.github.bucket4j.local.LocalBucketBuilder io.github.bucket4j.local.LocalBucketBuilder.addLimit(java.util.function.Function)'
+	at spike.server.Embedded.dependencies(Embedded.java:93)
+	at spike.server.Embedded.start(Embedded.java:38)
+	at spike.SpikePlugin.run(SpikePlugin.java:73)
+	at spike.SpikePlugin.lambda$init$0(SpikePlugin.java:32)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+SPIKE FAILED
