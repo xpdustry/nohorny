@@ -17,19 +17,6 @@ dependencyResolutionManagement {
                 artifact()
             }
         }
-        // Lets Gradle download and cache the ViT model of the server tests like any other dependency
-        exclusiveContent {
-            forRepository {
-                ivy("https://huggingface.co") {
-                    name = "huggingface"
-                    patternLayout { artifact("[organisation]/[module]/resolve/[revision]/onnx/[artifact].[ext]") }
-                    metadataSources { artifact() }
-                }
-            }
-            filter {
-                includeGroup("onnx-community")
-            }
-        }
     }
 }
 

@@ -1,0 +1,2 @@
+-- Run on every start, so each statement must be idempotent, like CREATE TABLE IF NOT EXISTS.
+-- The tables come with the features that need them.

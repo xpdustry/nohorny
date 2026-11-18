@@ -38,9 +38,3 @@ val typecheck = tasks.register<Pnpm>("pnpmCheck") {
 tasks.check { dependsOn(lint, typecheck) }
 
 tasks.assemble { dependsOn(build) }
-
-configurations.register("frontend") {
-    isCanBeConsumed = true
-    isCanBeResolved = false
-    outgoing.artifact(layout.projectDirectory.dir("dist/client")) { builtBy(build) }
-}
