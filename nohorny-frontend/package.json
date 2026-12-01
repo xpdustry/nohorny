@@ -22,7 +22,7 @@
     "@sentry/browser": "11.10.0",
     "@solidjs/meta": "2.0.0",
     "@solidjs/router": "2.0.0",
-    "@solidjs/web": "2.0.0",
+    "@solidjs/web": "2.0.4",
     "solid-js": "2.0.0"
   },
   "devDependencies": {
