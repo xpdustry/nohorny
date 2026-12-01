@@ -192,8 +192,8 @@ importers:
         specifier: 2.6.5
         version: 2.6.5
       '@solidjs/diagnostics':
-        specifier: 2.0.0
-        version: 2.0.0(@solidjs/web@2.0.0(solid-js@2.0.0))(solid-js@2.0.0)
+        specifier: 2.0.4
+        version: 2.0.4(@solidjs/web@2.0.0(solid-js@2.0.0))(solid-js@2.0.0)
       '@solidjs/vite-plugin':
         specifier: 3.0.1
         version: 3.0.1(@babel/core@7.29.7)(@solidjs/web@2.0.0(solid-js@2.0.0))(solid-js@2.0.0)(vite@8.3.5(@types/node@24.19.2)(jiti@2.7.0))
@@ -714,11 +714,11 @@ packages:
   '@solidjs/compiler@2.0.0':
     resolution: {integrity: sha512-Spgqz1+eojQ2pDl4yajnajIjX/kSusjTK/6mC6Fm7sAZ3YBI0yP4/epRR1hV08TU3YAH4xLBmZ6wjb1zC134Sw==}
 
-  '@solidjs/diagnostics@2.0.0':
-    resolution: {integrity: sha512-mjniTyT3W9Ohe+QN5anBA3h2Obl40AjEDx+vLcU+YsxteYNJ6FyoHBZ6cmf9ENLpcGEy2uk4q/9yV76/iVsfvQ==}
+  '@solidjs/diagnostics@2.0.4':
+    resolution: {integrity: sha512-nAUCcnIEaWuPwpL0vnA9IUhPRfLWUmkAD4Hh2B7vietzuP87aIxFTud+AFNS5HFJruC1cQMIAjxSwYR5s1AXZQ==}
     peerDependencies:
-      '@solidjs/web': ^2.0.0
-      solid-js: ^2.0.0
+      '@solidjs/web': ^2.0.4
+      solid-js: ^2.0.4
       vitest: '>=2.0.0'
     peerDependenciesMeta:
       vitest:
@@ -742,6 +742,10 @@ packages:
 
   '@solidjs/signals@2.0.0':
     resolution: {integrity: sha512-jrcT6XTVvsYRpesRp0At/mSUnsWr6jiprK8C93Oat56B8n7X9BMSe58Rxl6qSZUhBN0L+sxm8GzeO7HdhBXvDw==}
+    engines: {node: '>=22.12.0'}
+
+  '@solidjs/signals@2.0.4':
+    resolution: {integrity: sha512-U/Z0DOsoJO18Wsw/5piSrJhtj85nMOOD/ldn8ZP+CCA5RVcu4GDheNTOECOZwxCS+l7BVIzIakToJC91Q6lMXQ==}
     engines: {node: '>=22.12.0'}
 
   '@solidjs/vite-plugin@3.0.1':
@@ -1816,9 +1820,9 @@ snapshots:
       '@solidjs/compiler-wasm32-wasi': 2.0.0
       '@solidjs/compiler-win32-x64-msvc': 2.0.0
 
-  '@solidjs/diagnostics@2.0.0(@solidjs/web@2.0.0(solid-js@2.0.0))(solid-js@2.0.0)':
+  '@solidjs/diagnostics@2.0.4(@solidjs/web@2.0.0(solid-js@2.0.0))(solid-js@2.0.0)':
     dependencies:
-      '@solidjs/signals': 2.0.0
+      '@solidjs/signals': 2.0.4
       '@solidjs/web': 2.0.0(solid-js@2.0.0)
       solid-js: 2.0.0
 
@@ -1835,6 +1839,8 @@ snapshots:
       filesystem-routing: 0.5.0(vite@8.3.5(@types/node@24.19.2)(jiti@2.7.0))
 
   '@solidjs/signals@2.0.0': {}
+
+  '@solidjs/signals@2.0.4': {}
 
   '@solidjs/vite-plugin@3.0.1(@babel/core@7.29.7)(@solidjs/web@2.0.0(solid-js@2.0.0))(solid-js@2.0.0)(vite@8.3.5(@types/node@24.19.2)(jiti@2.7.0))':
     dependencies:
