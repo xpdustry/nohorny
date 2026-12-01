@@ -30,7 +30,7 @@
     "@solidjs/diagnostics": "2.0.0",
     "@solidjs/vite-plugin": "3.0.1",
     "@tailwindcss/vite": "4.3.4",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "filesystem-routing": "0.5.0",
     "prerender-crawler": "0.3.0",
     "tailwindcss": "4.3.4",
