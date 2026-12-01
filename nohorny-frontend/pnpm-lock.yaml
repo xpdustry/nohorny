@@ -179,8 +179,8 @@ importers:
         specifier: 2.0.0
         version: 2.0.0(@solidjs/web@2.0.0(solid-js@2.0.0))(solid-js@2.0.0)
       '@solidjs/router':
-        specifier: 2.0.0
-        version: 2.0.0(@solidjs/web@2.0.0(solid-js@2.0.0))(filesystem-routing@0.5.0(vite@8.3.5(@types/node@24.19.2)(jiti@2.7.0)))(solid-js@2.0.0)
+        specifier: 2.0.1
+        version: 2.0.1(@solidjs/web@2.0.0(solid-js@2.0.0))(filesystem-routing@0.5.0(vite@8.3.5(@types/node@24.19.2)(jiti@2.7.0)))(solid-js@2.0.0)
       '@solidjs/web':
         specifier: 2.0.0
         version: 2.0.0(solid-js@2.0.0)
@@ -730,8 +730,8 @@ packages:
       '@solidjs/web': ^2.0.0
       solid-js: ^2.0.0
 
-  '@solidjs/router@2.0.0':
-    resolution: {integrity: sha512-Zpa9djVKDigR1PYd6K32OFN3N90wymPk2yIWhV+Sdrz/aRPpMIIohI5dsAqwx5WIjQ3lBlECZHGBEzaPdcmpCA==}
+  '@solidjs/router@2.0.1':
+    resolution: {integrity: sha512-XFmb2A08mcvSnhKoM4x16Kt6olZMlnDUlzHA3w8nX3gpxPxOs40YP07rH2uNuTliTU7lavkcKIlpQzWzRi4yDw==}
     peerDependencies:
       '@solidjs/web': ^2.0.0
       filesystem-routing: '>=0.4.0'
@@ -1827,7 +1827,7 @@ snapshots:
       '@solidjs/web': 2.0.0(solid-js@2.0.0)
       solid-js: 2.0.0
 
-  '@solidjs/router@2.0.0(@solidjs/web@2.0.0(solid-js@2.0.0))(filesystem-routing@0.5.0(vite@8.3.5(@types/node@24.19.2)(jiti@2.7.0)))(solid-js@2.0.0)':
+  '@solidjs/router@2.0.1(@solidjs/web@2.0.0(solid-js@2.0.0))(filesystem-routing@0.5.0(vite@8.3.5(@types/node@24.19.2)(jiti@2.7.0)))(solid-js@2.0.0)':
     dependencies:
       '@solidjs/web': 2.0.0(solid-js@2.0.0)
       solid-js: 2.0.0
