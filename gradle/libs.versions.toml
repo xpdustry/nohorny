@@ -1,7 +1,7 @@
 [versions]
 nohorny = "4.0.0-beta.12"
 errorprone = "2.52.0"
-nullaway = "0.14.3"
+nullaway = "0.14.4"
 jmh = "1.37"
 
 [libraries]
