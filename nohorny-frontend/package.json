@@ -26,7 +26,7 @@
     "solid-js": "2.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.5",
+    "@biomejs/biome": "2.6.10",
     "@solidjs/diagnostics": "2.0.0",
     "@solidjs/vite-plugin": "3.0.1",
     "@tailwindcss/vite": "4.3.4",
