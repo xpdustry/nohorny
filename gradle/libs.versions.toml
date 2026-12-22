@@ -14,7 +14,7 @@ jazzer-junit = "com.code-intelligence:jazzer-junit:0.30.0"
 jmh-core = { module = "org.openjdk.jmh:jmh-core", version.ref = "jmh" }
 jmh-generator = { module = "org.openjdk.jmh:jmh-generator-annprocess", version.ref = "jmh" }
 
-nohorny-natives = "com.xpdustry:nohorny-natives:0.1.0"
+nohorny-natives = "com.xpdustry:nohorny-natives:0.2.0"
 sqlite-jdbc = "org.xerial:sqlite-jdbc:3.54.1.0"
 bouncycastle = "org.bouncycastle:bcprov-jdk18on:1.86"
 bucket4j = "com.bucket4j:bucket4j_jdk17-core:8.22.0"
